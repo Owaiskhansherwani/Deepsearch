@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# JSON data file
+sports_history.json
+
+# Bytecode
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Optional: compiled files
+*.pyo
+*.pyd
